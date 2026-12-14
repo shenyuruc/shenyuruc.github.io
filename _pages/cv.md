@@ -16,6 +16,11 @@ Academic Appointments
 * **Postdoctoral Researcher**, Fudan University, from 2024
 * **Assistant Professor**, Nanjing University of Finance and Economics, 2020–2026
 
+
+Academic Service
+======
+* Associate Editor, *Journal of Asian Economics*, 2026–Present
+
 Education
 ======
 * Ph.D. in Economics, Renmin University of China, 2020
@@ -35,16 +40,6 @@ Publications
 <ul>{% for post in site.publications reversed %}
   {% include archive-single-cv.html %}
 {% endfor %}</ul>
-
-Teaching
-======
-* Microeconomics (Undergraduate)
-* Labor Economics (Graduate)
-* Development Economics (Graduate)
-
-Academic Service
-======
-* Associate Editor, *Journal of Asian Economics*, 2026–Present
 
 Conference Presentations
 ======
