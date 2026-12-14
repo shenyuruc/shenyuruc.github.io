@@ -6,8 +6,8 @@ redirect_from:
   - /about/
   - /about.html
 ---
+I am an Associate Professor in the College of Economics and Management at Nanjing Agricultural University. I work in labor and development economics. I study how public policies and economic incentives shape individual decisions and what that means for people's well-being, with a particular focus on women and children.
 
-I am an associate professor in the College of Economics and Management, Nanjing Agricultural University. My research interest centers on labor and development economics, examining how economic incentives and constraints shape individuals’ decisions on education, health, employment, and fertility, with a particular focus on women’s outcomes.
 
 Academic Position
 ======
