@@ -1,6 +1,7 @@
+
 ---
 layout: archive
-title: "CV"
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -9,56 +10,44 @@ redirect_from:
 
 {% include base_path %}
 
+Academic Appointments
+======
+* **Associate Professor**, College of Economics and Management, Nanjing Agricultural University, 2026–Present
+* **Postdoctoral Researcher**, Fudan University, from 2024
+* **Assistant Professor**, Nanjing University of Finance and Economics, 2020–2026
+
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D. in Economics, Renmin University of China, 2020
+* Visiting Ph.D. Student, Department of Economics, Harvard University, 2017–2018
+* M.A. in Economics, Renmin University of China, 2016
+* B.A. in Economics, Beijing Jiaotong University, 2014
 
-Work experience
+Research Interests
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
-
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Labor Economics
+* Development Economics
+* Health Economics
+* Applied Microeconomics
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
+<ul>{% for post in site.publications reversed %}
+  {% include archive-single-cv.html %}
+{% endfor %}</ul>
+
 Teaching
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
+* Microeconomics (Undergraduate)
+* Labor Economics (Graduate)
+* Development Economics (Graduate)
+
+Academic Service
 ======
-* Currently signed in to 43 different slack teams
+* Associate Editor, *Journal of Asian Economics*, 2026–Present
+
+Conference Presentations
+======
+<ul>{% for post in site.talks reversed %}
+  {% include archive-single-talk-cv.html %}
+{% endfor %}</ul>
